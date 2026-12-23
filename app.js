@@ -1,111 +1,84 @@
-const CASE_DETAILS = {
-  hoyoverse: {
-    kicker: "Cross-Genre KOL Marketing",
-    title: "Genshin Impact & Zenless Zone Zero",
+const CASE_STUDIES = {
+  "esports-flagship": {
+    kicker: "PLATFORM ESPORTS & OFFICIAL BROADCASTS",
+    title: "Douyin VALORANT Cup S3–S4 & Official Live",
     summary:
-      "Dual-track creator amplification uniting hardcore ACG storytellers with mainstream gaming streamers.",
-    metrics: ["4,000+ KOL Pool", "Cross-Genre Breakout", "Multi-Platform Sync"],
+      "Billion-impression platform tournaments combined with studio-grade official game broadcasts.",
+    metrics: [
+      "VALORANT Cup S3: 3.7B Live Impressions",
+      "VALORANT Cup S4: 2.46B Live Impressions",
+      "18 Douyin Hot Searches",
+      "HoK Dev Live: 580K+ Reach / 6K+ PCU"
+    ],
     detail:
-      "For Zenless Zone Zero, we broke through traditional anime-game boundaries by pairing vertical lore & showcase creators with cross-genre entertainers. For Genshin Impact, synchronized creator collaborations drove recurring launch-week heat."
+      "We own the full tournament lifecycle — format architecture, creator rosters, multi-camera studio staging, and rapid post-match clip amplification. Alongside VALORANT Cups, we produced Douyin Honor of Kings Cup S2 (1.4B+ impressions), Identity V Fun Cup S3 (899M impressions), and 6-platform simultaneous DNF Mobile update broadcasts."
   },
-  "hok-launch": {
-    kicker: "Flagship IP Ecosystem",
-    title: "Honor of Kings: World & Honor of Kings: Chess",
+  "r1999-crossover": {
+    kicker: "CELEBRITY CROSSOVER & CREATIVE DESIGN",
+    title: "Reverse: 1999 Spring Festival Campaign",
     summary:
-      "Tiered MOBA streamer matrix tailored for world-building awareness and rapid gameplay adoption.",
-    metrics: ["Tiered Streamer Matrix", "3M+ Single Official Video", "High-Energy Live Co-Streams"],
+      "Cross-cultural theme-song campaign uniting artist Chen Lijun and composer Frankie Chan.",
+    metrics: [
+      "Douyin · Xiaohongshu · Bilibili · Weibo",
+      "Custom Poster & MV Visual Suite",
+      "Mainstream → Player Conversion"
+    ],
     detail:
-      "We structured creator waves around two distinct goals: lore & narrative creators built emotional anticipation for Honor of Kings: World, while high-skill strategy creators delivered plug-and-play guides for Honor of Kings: Chess."
+      "To break beyond core ACG circles for the Spring Festival release, our studio crafted bespoke posters, video cutdowns, and platform-native assets tailored for four major Chinese social ecosystems — translating cultural buzz directly into game installs."
   },
-  "fps-launch": {
-    kicker: "Full-Campaign Launch",
-    title: "VALORANT Mobile & Wildgate",
+  "hok-offline": {
+    kicker: "OFFLINE EXPERIENTIAL EVENTS",
+    title: "Honor of Kings: World Offline Playtests",
     summary:
-      "End-to-end launch buzz combining co-op squad storytelling, livestreams, and platform hot-search hooks.",
-    metrics: ["Trending Chart Placement", "Co-Op Squad Content", "Live + Short Video Loop"],
+      "Confidential KOL and core-player playtests executed at 150-guest scale with zero operational errors.",
+    metrics: [
+      "150-Guest Playtest Arena",
+      "Strict NDA & Security Protocols",
+      "End-to-End Venue & Online PR"
+    ],
     detail:
-      "From first-test reveals to open beta launches, our resource-driven planning paired custom creator squad challenges with live broadcast spikes to sustain organic player discussion."
+      "Across 2023 and 2024 editions, Sui Xing Culture handled venue architecture, gaming rig deployment, on-site hospitality, and coordinated social dissemination — preserving IP immersion while generating controlled pre-launch excitement."
   },
-  peacekeeper: {
-    kicker: "Official Account Operations · WeChat Video",
-    title: "Peacekeeper Elite Official Channel",
+  "official-ops": {
+    kicker: "OFFICIAL ACCOUNT OPERATIONS",
+    title: "Multi-Platform Channel Growth & 0-to-1 Incubation",
     summary:
-      "High-retention original video series and AI-assisted music remixes that outperformed every KPI.",
-    metrics: ["170M+ Views (240% KPI)", "3.4M+ Engagements (180% KPI)", "+217K Followers (210% KPI)"],
+      "Consistent 2x–5x KPI over-delivery across WeChat Video, Douyin, Kuaishou, Bilibili, and Xiaohongshu.",
+    metrics: [
+      "Peacekeeper Elite: 170M+ Views (240% KPI)",
+      "Naruto Mobile: 70M+ Views (500%+ KPI)",
+      "PEL RedNote: 0 → 150K in 4 Months",
+      "Tencent Games Bilibili: 15x Baseline Lift"
+    ],
     detail:
-      "By launching serialized comedy and action columns alongside AI vocal covers, we transformed the official WeChat Video channel into a high-engagement entertainment destination for players."
+      "We pair daily trend radars and original serialized formats (including live-action variety, documentaries, and AI vocal remixes) with rigorous monthly analytics — turning official channels into organic acquisition engines."
   },
-  naruto: {
-    kicker: "Official Account Operations · Douyin & Kuaishou",
-    title: "Naruto Mobile Official Channel",
+  "kol-matrix": {
+    kicker: "FULL-FUNNEL KOL MARKETING",
+    title: "Genshin Impact, ZZZ, HoK & VALORANT Mobile",
     summary:
-      "Dual-platform daily operations powered by rapid trend spotting and turnkey video production.",
-    metrics: ["70M+ Total Views", "3M+ Total Likes", "500%+ Overall KPI"],
+      "4,000+ gaming creators spanning MOBA, FPS, ACG, Cosplay, Animation, and AIGC.",
+    metrics: [
+      "4,000+ Total KOL Network",
+      "685M+ Combined Follower Reach",
+      "12 Mega-KOLs (10M+) · 500+ Core Creators"
+    ],
     detail:
-      "Our team ran synchronized editorial calendars, daily trend reports, creative scripts, and monthly analytics reviews across Douyin and Kuaishou — consistently surpassing quarterly KPI targets."
+      "By combining vertical IP storytellers with mainstream gaming entertainers, we consistently drive launch-week hot searches, lower new-player onboarding friction, and build lasting community momentum for Tier-1 releases."
   },
-  "rednote-ops": {
-    kicker: "0-to-1 Channel Incubation · Xiaohongshu",
-    title: "PEL Esports & Lost Light",
+  "live-commerce": {
+    kicker: "LIVE E-COMMERCE & CREATOR CAMPS",
+    title: "High-Converting Live Commerce & 7-Day Experiential Camps",
     summary:
-      "Proven cold-start methodology turning zero-base brand accounts into category benchmarks.",
-    metrics: ["PEL: 0 → 150K in 4 Months", "Lost Light: 0 → 60K in 3 Months", "3M+ Organic Views"],
+      "Seamless bridges from gaming entertainment into measurable GMV and offline fan immersion.",
+    metrics: [
+      "Chen Shuo Food: RMB 5M Single Session",
+      "SEVENCHIC: RMB 3M+ Monthly GMV (#1 Category)",
+      "HoK Merch Launch: RMB 1M+ Day-One GMV",
+      "Future Producer Camp: 7 Days · 0 Errors"
+    ],
     detail:
-      "We established repeatable visual systems, topic testing loops, and community interaction frameworks that earned direct invitations to share our playbooks with publisher teams."
-  },
-  "valorant-cup": {
-    kicker: "Platform-Scale Esports",
-    title: "Douyin VALORANT Cup S3 & S4",
-    summary:
-      "Two consecutive blockbuster creator tournament seasons setting platform-wide engagement benchmarks.",
-    metrics: ["S3: 3.7B Live Impressions", "S4: 2.46B Live Impressions", "18 Douyin Hot Searches"],
-    detail:
-      "Across Seasons 3 and 4, we managed full tournament operations, streamer rosters, broadcast storytelling, and post-match clip matrices — generating 3.3B+ combined tournament video views and 150+ viral 10K-like clips."
-  },
-  "hok-cup": {
-    kicker: "Platform-Scale Esports",
-    title: "Douyin Honor of Kings Cup S2",
-    summary:
-      "Creator-led MOBA tournament built to ignite platform-wide social discussion.",
-    metrics: ["1.4B+ Total Impressions", "600+ Campaign Posts", "15M+ Discussions"],
-    detail:
-      "Combining competitive tournament tension with creator rivalries, our team delivered seamless broadcast execution and multi-wave social amplification."
-  },
-  "idv-cup": {
-    kicker: "Community Esports",
-    title: "Identity V Fun Cup S3",
-    summary:
-      "Entertainment-first creator invitational driving record livestream popularity and meme velocity.",
-    metrics: ["899M Total Impressions", "850M Video Views", "27 Viral 10K-Like Clips"],
-    detail:
-      "Designed around creator chemistry and shareable highlight moments, the tournament produced 37 flagship editorial pieces and sustained peak viewership across every match day."
-  },
-  "official-live": {
-    kicker: "Official Game Broadcasts",
-    title: "Honor of Kings & DNF Mobile",
-    summary:
-      "Studio-grade multi-camera broadcasts synchronized across up to six major streaming platforms.",
-    metrics: ["580K+ Single-Stream Reach", "6,000+ Peak Concurrent", "6-Platform Simulcast"],
-    detail:
-      "From developer gameplay showcases for Honor of Kings to major version update specials for Dungeon & Fighter Mobile, our broadcast crew handles set design, live switching, and real-time audience pacing."
-  },
-  "ecom-live": {
-    kicker: "Live E-Commerce",
-    title: "Brand Store & Creator Specials",
-    summary:
-      "Data-driven live commerce bridging gaming audiences, merchandise drops, and consumer brands.",
-    metrics: ["RMB 5M Single-Session", "RMB 3M+ Monthly GMV", "RMB 1M+ Merch Launch Day"],
-    detail:
-      "We deliver custom visual packaging, host scripting, and real-time conversion optimization — achieving #1 category rankings (SEVENCHIC), RMB 5M creator specials (Chen Shuo Food), and smooth entertainment-to-commerce transitions."
-  },
-  "offline-events": {
-    kicker: "Offline Playtests & Camps",
-    title: "Honor of Kings: World & Future Producer Camp",
-    summary:
-      "Turnkey offline venue builds, confidential playtests, and multi-day experiential camps.",
-    metrics: ["150-Guest Playtest Venue", "7-Day Continuous Execution", "0 Operational Errors"],
-    detail:
-      "Our live-events division manages confidential KOL & core-player playtests, venue fabrication, on-site hospitality, and integrated online PR coverage with zero-error delivery."
+      "Our live operations division delivers custom set visuals, real-time pacing telemetry, and disciplined SOPs — serving both brand flagship live rooms and multi-day offline creator camps."
   }
 };
 
@@ -120,9 +93,7 @@ if (!("closedBy" in HTMLDialogElement.prototype)) {
       pressedOutside = isOutside(e, dialog);
     });
     dialog.addEventListener("pointerup", (e) => {
-      if (pressedOutside && isOutside(e, dialog)) {
-        dialog.close();
-      }
+      if (pressedOutside && isOutside(e, dialog)) dialog.close();
     });
   }
 }
@@ -137,13 +108,9 @@ const navDrawer = document.getElementById("nav-drawer");
 for (const btn of document.querySelectorAll("[data-open-dialog]")) {
   btn.addEventListener("click", () => {
     const targetId = btn.getAttribute("data-open-dialog");
-    if (navDrawer?.open && targetId !== "nav-drawer") {
-      navDrawer.close();
-    }
+    if (navDrawer?.open && targetId !== "nav-drawer") navDrawer.close();
     const target = document.getElementById(targetId);
-    if (target && !target.open) {
-      target.showModal();
-    }
+    if (target && !target.open) target.showModal();
   });
 }
 
@@ -153,37 +120,38 @@ for (const link of document.querySelectorAll("[data-close-drawer]")) {
   });
 }
 
-const tabs = Array.from(document.querySelectorAll('[role="tab"]'));
-const panels = Array.from(document.querySelectorAll('[role="tabpanel"]'));
+const filterTabs = Array.from(document.querySelectorAll('[role="tab"][data-filter]'));
+const workCards = Array.from(document.querySelectorAll("#work-grid .bento-card"));
 
-function activateTab(tab, moveFocus = false) {
-  for (const t of tabs) {
-    const selected = t === tab;
-    t.setAttribute("aria-selected", String(selected));
-    t.tabIndex = selected ? 0 : -1;
+function applyFilter(tab, moveFocus = false) {
+  const key = tab.dataset.filter;
+  for (const t of filterTabs) {
+    const active = t === tab;
+    t.setAttribute("aria-selected", String(active));
+    t.tabIndex = active ? 0 : -1;
   }
-  for (const p of panels) {
-    p.hidden = p.id !== tab.getAttribute("aria-controls");
+  for (const card of workCards) {
+    card.hidden = key !== "all" && card.dataset.category !== key;
   }
   if (moveFocus) tab.focus();
 }
 
-for (const tab of tabs) {
-  tab.addEventListener("click", () => activateTab(tab));
+for (const tab of filterTabs) {
+  tab.addEventListener("click", () => applyFilter(tab));
   tab.addEventListener("keydown", (e) => {
-    const idx = tabs.indexOf(tab);
+    const i = filterTabs.indexOf(tab);
     if (e.key === "ArrowRight") {
       e.preventDefault();
-      activateTab(tabs[(idx + 1) % tabs.length], true);
+      applyFilter(filterTabs[(i + 1) % filterTabs.length], true);
     } else if (e.key === "ArrowLeft") {
       e.preventDefault();
-      activateTab(tabs[(idx - 1 + tabs.length) % tabs.length], true);
+      applyFilter(filterTabs[(i - 1 + filterTabs.length) % filterTabs.length], true);
     } else if (e.key === "Home") {
       e.preventDefault();
-      activateTab(tabs[0], true);
+      applyFilter(filterTabs[0], true);
     } else if (e.key === "End") {
       e.preventDefault();
-      activateTab(tabs[tabs.length - 1], true);
+      applyFilter(filterTabs[filterTabs.length - 1], true);
     }
   });
 }
@@ -197,7 +165,7 @@ const caseDetail = document.getElementById("case-dialog-detail");
 
 for (const btn of document.querySelectorAll("[data-case-id]")) {
   btn.addEventListener("click", () => {
-    const data = CASE_DETAILS[btn.dataset.caseId];
+    const data = CASE_STUDIES[btn.dataset.caseId];
     if (!data || !caseDialog) return;
     caseKicker.textContent = data.kicker;
     caseTitle.textContent = data.title;
@@ -219,13 +187,13 @@ const artTitle = document.getElementById("art-dialog-title");
 const artImg = document.getElementById("art-dialog-img");
 const artDesc = document.getElementById("art-dialog-desc");
 
-for (const trigger of document.querySelectorAll("[data-art-src]")) {
-  trigger.addEventListener("click", () => {
+for (const btn of document.querySelectorAll("[data-art-src]")) {
+  btn.addEventListener("click", () => {
     if (!artDialog) return;
-    artTitle.textContent = trigger.dataset.artTitle || "Artwork Preview";
-    artImg.src = trigger.dataset.artSrc;
-    artImg.alt = trigger.dataset.artTitle || "Sui Xing Culture artwork";
-    artDesc.textContent = trigger.dataset.artDesc || "";
+    artTitle.textContent = btn.dataset.artTitle || "Studio Artwork";
+    artImg.src = btn.dataset.artSrc;
+    artImg.alt = btn.dataset.artTitle || "Sui Xing Culture artwork";
+    artDesc.textContent = btn.dataset.artDesc || "";
     artDialog.showModal();
   });
 }
@@ -235,28 +203,26 @@ const inquiryForm = document.getElementById("inquiry-form");
 const inquiryStatus = document.getElementById("inquiry-status");
 const cancelInquiry = document.getElementById("cancel-inquiry");
 
-cancelInquiry?.addEventListener("click", () => {
-  contactDialog?.close();
-});
+cancelInquiry?.addEventListener("click", () => contactDialog?.close());
 
 inquiryForm?.addEventListener("submit", async (e) => {
   e.preventDefault();
   const fd = new FormData(inquiryForm);
-  const summary = [
-    `[Sui Xing Culture Partnership Inquiry]`,
+  const brief = [
+    "[Sui Xing Culture — Partnership Inquiry]",
     `Name: ${fd.get("name")}`,
     `Company: ${fd.get("org")}`,
     `Email: ${fd.get("email")}`,
-    `Service: ${fd.get("service")}`,
-    `Brief: ${fd.get("message")}`
+    `Focus: ${fd.get("service")}`,
+    `Overview: ${fd.get("message")}`
   ].join("\n");
 
   try {
-    await navigator.clipboard.writeText(summary);
+    await navigator.clipboard.writeText(brief);
     inquiryStatus.textContent =
-      "Inquiry brief copied to your clipboard — ready to paste into email or WeChat.";
+      "Formatted brief copied to clipboard — ready to share via email or WeChat.";
   } catch {
     inquiryStatus.textContent =
-      "Inquiry prepared. Please send your brief to Hangzhou Suixing Culture Media Co., Ltd.";
+      "Brief prepared. Reach out to Hangzhou Suixing Culture Media Co., Ltd. to continue.";
   }
 });
