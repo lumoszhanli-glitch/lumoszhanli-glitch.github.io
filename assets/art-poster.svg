@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 495" width="820" height="495" fill="none">
+  <defs>
+    <linearGradient id="posterBg" x1="0" y1="0" x2="820" y2="495" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1A1F36"/>
+      <stop offset="100%" stop-color="#2E1B24"/>
+    </linearGradient>
+    <linearGradient id="crimson" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E11D48"/>
+      <stop offset="100%" stop-color="#9F1239"/>
+    </linearGradient>
+  </defs>
+  <rect width="820" height="495" fill="url(#posterBg)"/>
+  <!-- Left Poster Frame -->
+  <g transform="translate(46 44)">
+    <rect width="218" height="407" rx="14" fill="#13192B" stroke="#E5B85B" stroke-width="2.5"/>
+    <rect x="18" y="22" width="182" height="62" rx="8" fill="url(#crimson)" opacity="0.9"/>
+    <text x="109" y="50" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#FFE6A3" letter-spacing="1.5">REVERSE: 1999</text>
+    <text x="109" y="70" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#FFFFFF">SPRING FESTIVAL</text>
+    <circle cx="109" cy="218" r="64" fill="#F5B82E" opacity="0.18"/>
+    <path d="M62 340 C72 268 146 268 156 340 Z" fill="#E11D48" opacity="0.72"/>
+    <circle cx="109" cy="216" r="32" fill="#F8D8C4"/>
+    <text x="109" y="378" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#FFE6A3">Chen Lijun Edition</text>
+  </g>
+  <!-- Middle Poster Frame -->
+  <g transform="translate(284 44)">
+    <rect width="218" height="407" rx="14" fill="#13192B" stroke="#E5B85B" stroke-width="2.5"/>
+    <rect x="18" y="22" width="182" height="62" rx="8" fill="url(#crimson)" opacity="0.9"/>
+    <text x="109" y="50" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#FFE6A3" letter-spacing="1.5">REVERSE: 1999</text>
+    <text x="109" y="70" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#FFFFFF">THEME SONG</text>
+    <circle cx="109" cy="218" r="64" fill="#6B4CE6" opacity="0.22"/>
+    <path d="M62 340 C72 268 146 268 156 340 Z" fill="#D98E0F" opacity="0.72"/>
+    <circle cx="109" cy="216" r="32" fill="#F3CDB6"/>
+    <text x="109" y="378" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#FFE6A3">Frankie Chan Edition</text>
+  </g>
+  <!-- Right Editorial Panel -->
+  <g transform="translate(534 76)">
+    <text x="0" y="26" font-family="system-ui, sans-serif" font-size="13" font-weight="800" fill="#F5C953" letter-spacing="2">CAMPAIGN POSTER SUITE</text>
+    <text x="0" y="68" font-family="system-ui, sans-serif" font-size="26" font-weight="800" fill="#FFFFFF">Artist Crossover</text>
+    <text x="0" y="100" font-family="system-ui, sans-serif" font-size="26" font-weight="800" fill="#FFFFFF">Visual System</text>
+    <text x="0" y="148" font-family="system-ui, sans-serif" font-size="14" fill="#D8D2E8">Custom key visuals &amp; multi-ratio</text>
+    <text x="0" y="172" font-family="system-ui, sans-serif" font-size="14" fill="#D8D2E8">deliverables tailored for Douyin,</text>
+    <text x="0" y="196" font-family="system-ui, sans-serif" font-size="14" fill="#D8D2E8">Xiaohongshu, Bilibili &amp; Weibo.</text>
+    <rect x="0" y="242" width="236" height="44" rx="10" fill="#F5B82E"/>
+    <text x="118" y="269" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="800" fill="#1F1912">Celebrity → Player Conversion</text>
+  </g>
+</svg>

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 524" width="460" height="524" fill="none">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="52%" r="46%">
+      <stop offset="0%" stop-color="#FFE494" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#FFE494" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="helmetGrad" x1="120" y1="90" x2="340" y2="350" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="65%" stop-color="#F2F0FA"/>
+      <stop offset="100%" stop-color="#D9D3EA"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFE27A"/>
+      <stop offset="50%" stop-color="#F5B82E"/>
+      <stop offset="100%" stop-color="#C97D0C"/>
+    </linearGradient>
+    <radialGradient id="starGrad" cx="45%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#FFFDF0"/>
+      <stop offset="45%" stop-color="#FFE07D"/>
+      <stop offset="100%" stop-color="#F29F18"/>
+    </radialGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#8C5A08" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <circle cx="230" cy="272" r="205" fill="url(#bgGlow)"/>
+  <!-- Orbit ring -->
+  <ellipse cx="230" cy="282" rx="185" ry="54" transform="rotate(-14 230 282)" stroke="#F5B82E" stroke-width="2.5" stroke-dasharray="7 7" opacity="0.65"/>
+  <!-- Suit body -->
+  <g filter="url(#softShadow)">
+    <rect x="166" y="348" width="128" height="106" rx="52" fill="#F4F2FA" stroke="#5A4530" stroke-width="5"/>
+    <ellipse cx="195" cy="444" rx="26" ry="20" fill="#EAE6F4" stroke="#5A4530" stroke-width="5"/>
+    <ellipse cx="265" cy="444" rx="26" ry="20" fill="#EAE6F4" stroke="#5A4530" stroke-width="5"/>
+    <!-- Left ear pod -->
+    <rect x="64" y="198" width="44" height="84" rx="22" fill="url(#goldGrad)" stroke="#5A4530" stroke-width="5"/>
+    <rect x="76" y="212" width="18" height="56" rx="9" fill="#3B56C4"/>
+    <!-- Right ear pod + antenna -->
+    <rect x="352" y="198" width="44" height="84" rx="22" fill="url(#goldGrad)" stroke="#5A4530" stroke-width="5"/>
+    <rect x="366" y="212" width="18" height="56" rx="9" fill="#3B56C4"/>
+    <path d="M396 222 L434 240 L396 258 Z" fill="#C97D0C" stroke="#5A4530" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Helmet -->
+    <circle cx="230" cy="236" r="142" fill="url(#helmetGrad)" stroke="#5A4530" stroke-width="6"/>
+    <!-- Helmet shine -->
+    <path d="M138 158 C164 124 218 112 268 124" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" opacity="0.85"/>
+    <!-- Cat-shaped dark visor -->
+    <path d="M136 224 C136 184 166 172 192 178 L210 162 L230 176 L250 162 L268 178 C294 172 324 184 324 224 C324 274 286 298 230 298 C174 298 136 274 136 224 Z" fill="#4B4854" stroke="#36323F" stroke-width="4"/>
+    <!-- Pixel cute face -->
+    <path d="M180 240 L196 232 L210 240" stroke="#7AE8FF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M250 240 L264 232 L280 240" stroke="#7AE8FF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M222 252 L230 260 L238 252" stroke="#7AE8FF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Purple alien buddy on helmet -->
+    <g transform="translate(110 56) rotate(-18)">
+      <ellipse cx="46" cy="46" rx="34" ry="26" fill="#7C56E8" stroke="#2F1D5E" stroke-width="4.5"/>
+      <line x1="30" y1="22" x2="22" y2="6" stroke="#2F1D5E" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="21" cy="5" r="5" fill="#A688FF" stroke="#2F1D5E" stroke-width="3"/>
+      <line x1="60" y1="22" x2="68" y2="6" stroke="#2F1D5E" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="69" cy="5" r="5" fill="#A688FF" stroke="#2F1D5E" stroke-width="3"/>
+      <ellipse cx="33" cy="46" rx="9" ry="12" fill="#1F192E"/>
+      <ellipse cx="59" cy="46" rx="9" ry="12" fill="#1F192E"/>
+      <circle cx="31" cy="42" r="3" fill="#7AE8FF"/>
+      <circle cx="57" cy="42" r="3" fill="#7AE8FF"/>
+    </g>
+    <!-- Glowing Star held in front -->
+    <g transform="translate(96 266)">
+      <path d="M98 10 L124 68 L188 75 L140 118 L154 180 L98 148 L42 180 L56 118 L8 75 L72 68 Z" fill="url(#starGrad)" stroke="#D97B0C" stroke-width="6" stroke-linejoin="round"/>
+      <circle cx="96" cy="96" r="34" fill="#FFFFFF" opacity="0.55"/>
+    </g>
+    <!-- Right arm hugging star -->
+    <ellipse cx="268" cy="368" rx="34" ry="18" transform="rotate(-12 268 368)" fill="#F4F2FA" stroke="#5A4530" stroke-width="5"/>
+  </g>
+  <!-- Sparkles -->
+  <path d="M342 126 L348 142 L364 148 L348 154 L342 170 L336 154 L320 148 L336 142 Z" fill="#F5B82E"/>
+  <path d="M92 318 L96 328 L106 332 L96 336 L92 346 L88 336 L78 332 L88 328 Z" fill="#6B4CE6"/>
+  <path d="M352 332 L357 345 L370 350 L357 355 L352 368 L347 355 L334 350 L347 345 Z" fill="#F5B82E"/>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 495" width="880" height="495" fill="none">
+  <defs>
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="495" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF2CC"/>
+      <stop offset="55%" stop-color="#FFD97D"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+  <rect width="880" height="495" fill="url(#skyGrad)"/>
+  <circle cx="690" cy="130" r="64" fill="#FFFDF5" opacity="0.88"/>
+  <path d="M0 350 L180 220 L340 310 L540 190 L720 295 L880 215 L880 495 L0 495 Z" fill="#6B4506" opacity="0.25"/>
+  <path d="M0 390 L220 280 L430 365 L650 260 L880 355 L880 495 L0 495 Z" fill="#3B2608" opacity="0.5"/>
+  <rect x="48" y="44" width="784" height="148" rx="20" fill="rgba(255,253,248,0.92)"/>
+  <text x="76" y="86" font-family="system-ui, sans-serif" font-size="13" font-weight="800" fill="#9A6204" letter-spacing="2">HAND-DRAWN × AI-ASSISTED PIPELINE</text>
+  <text x="76" y="120" font-family="system-ui, sans-serif" font-size="25" font-weight="800" fill="#1F1912">Promotional Scenes &amp; Viral Short Animations</text>
+  <text x="76" y="152" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#5B4D3C">Flagship AI-assisted gaming short surpassed 2.88M+ organic views with rapid studio turnaround.</text>
+  <!-- 3 Pipeline Pills -->
+  <g transform="translate(48 394)">
+    <rect width="244" height="58" rx="14" fill="#1F1912"/>
+    <text x="122" y="34" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#FFE6A3">01 · Artist Draft &amp; Composition</text>
+  </g>
+  <g transform="translate(318 394)">
+    <rect width="244" height="58" rx="14" fill="#1F1912"/>
+    <text x="122" y="34" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#FFE6A3">02 · AI Scene &amp; Lighting Pass</text>
+  </g>
+  <g transform="translate(588 394)">
+    <rect width="244" height="58" rx="14" fill="#1F1912"/>
+    <text x="122" y="34" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#FFE6A3">03 · Manual Polish &amp; Delivery</text>
+  </g>
+</svg>

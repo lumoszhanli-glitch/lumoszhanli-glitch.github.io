@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 495" width="880" height="495" fill="none">
+  <defs>
+    <linearGradient id="kaBg" x1="0" y1="0" x2="880" y2="495" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E1B2E"/>
+      <stop offset="100%" stop-color="#362A4F"/>
+    </linearGradient>
+    <linearGradient id="goldBorder" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFE28A"/>
+      <stop offset="100%" stop-color="#C98A14"/>
+    </linearGradient>
+  </defs>
+  <rect width="880" height="495" fill="url(#kaBg)"/>
+  <circle cx="760" cy="80" r="180" fill="#F5B82E" opacity="0.14"/>
+  <circle cx="120" cy="420" r="160" fill="#6B4CE6" opacity="0.22"/>
+  <text x="56" y="76" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#F5C953" letter-spacing="2">ORIGINAL KEY ART &amp; PORTRAITS</text>
+  <text x="56" y="108" font-family="system-ui, sans-serif" font-size="25" font-weight="800" fill="#FFFFFF">MMO &amp; Fantasy RPG Character Art Direction</text>
+  <!-- 3 Framed Art Cards -->
+  <g transform="translate(56 144)">
+    <rect width="236" height="270" rx="16" fill="#2A243F" stroke="url(#goldBorder)" stroke-width="2.5"/>
+    <path d="M118 52 C148 52 164 78 164 114 C164 148 144 176 118 176 C92 176 72 148 72 114 C72 78 88 52 118 52 Z" fill="#F3E8FF" opacity="0.18"/>
+    <path d="M56 218 C64 176 172 176 180 218 Z" fill="#F5B82E" opacity="0.35"/>
+    <circle cx="118" cy="112" r="28" fill="#FFE4C9"/>
+    <text x="118" y="246" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#FFE6A3">Wuxia Hero Portrait</text>
+  </g>
+  <g transform="translate(322 144)">
+    <rect width="236" height="270" rx="16" fill="#2A243F" stroke="url(#goldBorder)" stroke-width="2.5"/>
+    <path d="M118 46 L142 112 L118 178 L94 112 Z" fill="#60A5FA" opacity="0.35"/>
+    <path d="M56 218 C64 176 172 176 180 218 Z" fill="#7C56E8" opacity="0.45"/>
+    <circle cx="118" cy="112" r="28" fill="#FFE4C9"/>
+    <text x="118" y="246" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#FFE6A3">Celestial Maiden Key Art</text>
+  </g>
+  <g transform="translate(588 144)">
+    <rect width="236" height="270" rx="16" fill="#2A243F" stroke="url(#goldBorder)" stroke-width="2.5"/>
+    <circle cx="118" cy="112" r="56" fill="#F5B82E" opacity="0.22"/>
+    <path d="M56 218 C64 176 172 176 180 218 Z" fill="#34D399" opacity="0.35"/>
+    <circle cx="118" cy="112" r="28" fill="#FFE4C9"/>
+    <text x="118" y="246" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#FFE6A3">Paired Chibi Variant</text>
+  </g>
+  <text x="56" y="454" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#C9C1D9">HAND-PAINTED LINEWORK · CHARACTER TURNAROUNDS · OFFICIAL SOCIAL VISUALS</text>
+</svg>

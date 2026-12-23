@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 495" width="880" height="495" fill="none">
+  <rect width="880" height="495" fill="#FFF8E6"/>
+  <rect x="28" y="28" width="824" height="439" rx="22" fill="#FFFFFF" stroke="#E8D2A0" stroke-width="2"/>
+  <text x="58" y="76" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#9A6204" letter-spacing="2">CHIBI &amp; AVATAR SYSTEM</text>
+  <text x="58" y="106" font-family="system-ui, sans-serif" font-size="24" font-weight="800" fill="#1F1912">Stylized IP Emotes, Character Sheets &amp; Stickers</text>
+  <!-- 4 Chibi Avatar Tiles -->
+  <g transform="translate(58 140)">
+    <rect width="176" height="220" rx="18" fill="#FFF2CC" stroke="#E6BA5C" stroke-width="2"/>
+    <circle cx="88" cy="96" r="52" fill="#3B82F6"/>
+    <circle cx="88" cy="98" r="40" fill="#FFE6D5"/>
+    <path d="M48 92 C48 56 128 56 128 92 C116 74 60 74 48 92 Z" fill="#262338"/>
+    <circle cx="72" cy="100" r="6" fill="#1F1912"/>
+    <circle cx="104" cy="100" r="6" fill="#1F1912"/>
+    <circle cx="70" cy="98" r="2" fill="#FFFFFF"/>
+    <circle cx="102" cy="98" r="2" fill="#FFFFFF"/>
+    <path d="M82 114 Q88 120 94 114" stroke="#D96B43" stroke-width="3" stroke-linecap="round"/>
+    <text x="88" y="186" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#1F1912">Cyber Mascot</text>
+    <text x="88" y="204" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#6B5A45">Avatar Pack</text>
+  </g>
+  <g transform="translate(254 140)">
+    <rect width="176" height="220" rx="18" fill="#F4F0FF" stroke="#C6B5F5" stroke-width="2"/>
+    <circle cx="88" cy="96" r="52" fill="#F59E0B"/>
+    <circle cx="88" cy="98" r="40" fill="#FFE6D5"/>
+    <path d="M46 92 C50 50 126 50 130 92 C118 66 58 66 46 92 Z" fill="#F5B82E"/>
+    <circle cx="72" cy="100" r="6" fill="#3B82F6"/>
+    <circle cx="104" cy="100" r="6" fill="#3B82F6"/>
+    <path d="M80 114 Q88 122 96 114" stroke="#D96B43" stroke-width="3" stroke-linecap="round"/>
+    <text x="88" y="186" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#1F1912">Gamer Chibi</text>
+    <text x="88" y="204" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#6B5A45">Line Stickers</text>
+  </g>
+  <g transform="translate(450 140)">
+    <rect width="176" height="220" rx="18" fill="#FFF0F2" stroke="#F0B6C0" stroke-width="2"/>
+    <circle cx="88" cy="96" r="52" fill="#EC4899"/>
+    <circle cx="88" cy="98" r="40" fill="#FFE6D5"/>
+    <path d="M48 92 C48 54 128 54 128 92 C112 72 64 72 48 92 Z" fill="#6B4CE6"/>
+    <path d="M66 100 L78 100 M98 100 L110 100" stroke="#1F1912" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="66" cy="110" r="5" fill="#FCA5A5"/>
+    <circle cx="110" cy="110" r="5" fill="#FCA5A5"/>
+    <text x="88" y="186" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#1F1912">Reaction Set</text>
+    <text x="88" y="204" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#6B5A45">24-Emote Suite</text>
+  </g>
+  <g transform="translate(646 140)">
+    <rect width="176" height="220" rx="18" fill="#ECFDF5" stroke="#A7E3C6" stroke-width="2"/>
+    <circle cx="88" cy="96" r="52" fill="#10B981"/>
+    <circle cx="88" cy="98" r="40" fill="#FFE6D5"/>
+    <path d="M48 92 C48 54 128 54 128 92 C116 74 60 74 48 92 Z" fill="#1F2937"/>
+    <circle cx="72" cy="100" r="6" fill="#10B981"/>
+    <circle cx="104" cy="100" r="6" fill="#10B981"/>
+    <path d="M82 115 Q88 119 94 115" stroke="#D96B43" stroke-width="3" stroke-linecap="round"/>
+    <text x="88" y="186" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#1F1912">Squad Icons</text>
+    <text x="88" y="204" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#6B5A45">Community Drops</text>
+  </g>
+  <text x="58" y="424" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#5B4D3C">SUI XING CREATIVE STUDIO · HIGH-VELOCITY IP CHARACTER &amp; STICKER PRODUCTION</text>
+</svg>
