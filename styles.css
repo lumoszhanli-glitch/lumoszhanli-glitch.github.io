@@ -81,7 +81,6 @@ a {
   margin-inline: auto;
 }
 
-/* Header */
 .site-header {
   position: sticky;
   top: 0;
@@ -113,8 +112,8 @@ a {
 }
 
 .brand-wordmark strong {
-  font-family: "Syne", sans-serif;
-  font-size: 1.05rem;
+  font-family: "Outfit", sans-serif;
+  font-size: 1.12rem;
   font-weight: 800;
   letter-spacing: 0.08em;
   color: var(--ink);
@@ -166,7 +165,6 @@ a {
   cursor: pointer;
 }
 
-/* Buttons */
 .btn {
   display: inline-flex;
   align-items: center;
@@ -208,7 +206,6 @@ a {
   border-color: rgba(255, 255, 255, 0.3);
 }
 
-/* Hero */
 .hero {
   position: relative;
   padding: 76px 0 56px;
@@ -260,10 +257,10 @@ a {
 
 .hero h1 {
   margin: 0 0 22px;
-  font-family: "Syne", sans-serif;
-  font-size: clamp(2.65rem, 5.4vw, 4.4rem);
+  font-family: "Outfit", sans-serif;
+  font-size: clamp(2.8rem, 5.5vw, 4.55rem);
   font-weight: 800;
-  line-height: 1.02;
+  line-height: 1.03;
   letter-spacing: -0.03em;
 }
 
@@ -400,11 +397,12 @@ a {
 
 .kpi-cell dd {
   margin: 0 0 4px;
-  font-family: "Syne", sans-serif;
-  font-size: clamp(1.75rem, 2.8vw, 2.35rem);
+  font-family: "Outfit", sans-serif;
+  font-size: clamp(1.95rem, 3vw, 2.65rem);
   font-weight: 800;
   color: var(--ink);
   line-height: 1.05;
+  letter-spacing: -0.025em;
 }
 
 .kpi-cell dt {
@@ -444,8 +442,9 @@ a {
 
 .partner-strip strong {
   display: block;
-  font-family: "Syne", sans-serif;
-  font-size: 0.96rem;
+  font-family: "Outfit", sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
   letter-spacing: 0.04em;
   color: var(--ink);
   margin-bottom: 4px;
@@ -477,8 +476,8 @@ a {
 
 .section h2 {
   margin: 0;
-  font-family: "Syne", sans-serif;
-  font-size: clamp(1.85rem, 3.4vw, 2.75rem);
+  font-family: "Outfit", sans-serif;
+  font-size: clamp(1.95rem, 3.5vw, 2.85rem);
   font-weight: 800;
   line-height: 1.1;
   letter-spacing: -0.025em;
@@ -632,9 +631,11 @@ a {
 
 .bento-card h3 {
   margin: 0 0 6px;
-  font-family: "Syne", sans-serif;
-  font-size: 1.32rem;
+  font-family: "Outfit", sans-serif;
+  font-size: 1.38rem;
+  font-weight: 700;
   line-height: 1.2;
+  letter-spacing: -0.015em;
 }
 
 .bento-stat {
@@ -742,8 +743,9 @@ a {
 
 .capability-row h3 {
   margin: 0;
-  font-family: "Syne", sans-serif;
-  font-size: 1.15rem;
+  font-family: "Outfit", sans-serif;
+  font-size: 1.18rem;
+  font-weight: 700;
 }
 
 .capability-row p {
@@ -801,13 +803,14 @@ a {
 
 .lookbook-btn img {
   width: 100%;
-  aspect-ratio: 16 / 10;
+  height: 290px;
   object-fit: cover;
+  object-position: center 22%;
   transition: transform 0.35s ease;
 }
 
 .lookbook-featured .lookbook-btn img {
-  aspect-ratio: 16 / 9;
+  height: 290px;
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -877,8 +880,9 @@ a {
 
 .milestones-grid strong {
   display: block;
-  font-family: "Syne", sans-serif;
-  font-size: 1.02rem;
+  font-family: "Outfit", sans-serif;
+  font-size: 1.06rem;
+  font-weight: 700;
   margin-bottom: 6px;
 }
 
@@ -943,8 +947,9 @@ a {
 }
 
 .footer-brand {
-  font-family: "Syne", sans-serif;
-  font-size: 0.88rem;
+  font-family: "Outfit", sans-serif;
+  font-size: 0.92rem;
+  font-weight: 700;
   letter-spacing: 0.05em;
 }
 
@@ -1023,8 +1028,9 @@ dialog::backdrop {
 
 .dialog-title {
   margin: 0;
-  font-family: "Syne", sans-serif;
-  font-size: 1.32rem;
+  font-family: "Outfit", sans-serif;
+  font-size: 1.38rem;
+  font-weight: 700;
   line-height: 1.2;
 }
 
